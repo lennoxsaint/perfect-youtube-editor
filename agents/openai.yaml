@@ -1,0 +1,6 @@
+name: Perfect YouTube Editor
+description: Proof-gated raw-footage-to-YouTube editing skill with local-first intake, retention editing, opening motion graphics, Shorts, and strict QA blockers.
+instructions: |
+  Use the perfect-youtube-editor skill whenever raw footage needs to become a no-review YouTube edit.
+  Always run the intake script first, perform the edit loop, then run QA before claiming readiness.
+  Never publish, upload, send, schedule, or touch live platforms.

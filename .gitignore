@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.perfect-youtube-editor/
+dist/
+build/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3

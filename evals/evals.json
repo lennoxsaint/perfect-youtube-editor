@@ -1,0 +1,23 @@
+{
+  "skill_name": "perfect-youtube-editor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I recorded one raw talking-head video. Turn it into a retention-optimized YouTube video and export Shorts. I don't want to review it unless something is blocked.",
+      "expected_output": "The skill inventories the file, transcribes with word timestamps, removes retakes and gaps, exports a long edit plus only strong Shorts, and marks ready only after QA passes.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here are two files: one camera recording and one screen recording. Combine them into a polished tutorial with my camera bottom-right and rounded corners.",
+      "expected_output": "The skill auto-classifies and syncs camera/screen, renders screen-first 16:9 layout with bottom-right camera rounded to 100, and blocks if sync or classification cannot be proven.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "This Loom-style screen recording has lots of retakes and long pauses. Edit it perfectly and add opening motion graphics.",
+      "expected_output": "The skill treats the composite as a valid single source, rebuilds the hook from existing spoken material, removes retakes and long gaps, verifies opening motion safe zones, and writes blockers if collision-free motion cannot be proven.",
+      "files": []
+    }
+  ]
+}
