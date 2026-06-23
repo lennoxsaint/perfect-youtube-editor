@@ -1,44 +1,23 @@
-# Perfect YouTube Editor
+# Perfect YouTube Editor Has Moved To Eddy
 
-A Codex-first skill for turning raw footage into a proof-gated YouTube edit plus Shorts.
+This repo is now a redirect shim.
 
-The core rule is simple: the skill only marks a video `ready_no_review_required` when automated QA can prove the edit passed. If it cannot prove that, it writes exact blockers instead of pretending the video is finished.
+Use Eddy instead:
 
-## Install
-
-```sh
-mkdir -p ~/.codex/skills
-git clone https://github.com/lennoxsaint/perfect-youtube-editor.git ~/.codex/skills/perfect-youtube-editor
+```bash
+git clone https://github.com/lennoxsaint/eddy.git
+cd eddy
+python3 scripts/install_agent_skill.py --agent auto --install-editable
+eddy doctor
+eddy run /path/to/footage-or-folder
 ```
 
-## Use
+Eddy is the canonical editor skill and repo. It handles the long-form edit, Studio-Sound-style local
+audio cleanup, blinkless screen-first renders, bottom-right long-form camera layout, stacked Shorts
+with karaoke captions, and proof-gated QA.
 
-```sh
-python3 ~/.codex/skills/perfect-youtube-editor/scripts/run_perfect_youtube_editor.py \
-  --input /path/to/raw-or-folder \
-  --output /path/to/output-folder
-```
+This shim remains only so old prompts, links, and installed skills do not strand an agent on stale
+instructions. It must not be extended with new editing logic.
 
-Then invoke Codex with the skill and ask it to complete the edit loop. Run QA at the end:
-
-```sh
-python3 ~/.codex/skills/perfect-youtube-editor/scripts/run_perfect_youtube_editor.py \
-  --input /path/to/raw-or-folder \
-  --output /path/to/output-folder \
-  --stage qa
-```
-
-## What It Supports
-
-- one raw talking-head video
-- one Loom-style or composite screen recording
-- separate camera and screen recordings
-- bottom-right camera/webcam layout
-- tight retention edits
-- retake removal
-- first 30-60 seconds of safe-zone motion graphics
-- up to five strong captioned Shorts
-
-## Boundary
-
-This repository does not publish, upload, schedule, or post anywhere. It produces local review/export artifacts only.
+Boundary: no publishing, uploading, sending, scheduling, or live social actions. Eddy produces local
+review/export artifacts only.
